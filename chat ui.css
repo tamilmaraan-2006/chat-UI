@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: #000; /* BLACK BACKGROUND */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App Container */
+.chat-app {
+  width: 380px;
+  height: 580px;
+  background: linear-gradient(180deg, #ffffff, #f0f4ff);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.15);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+  padding: 15px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+}
+
+.profile {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff, #c7d2fe);
+}
+
+.profile span {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* Body */
+.chat-body {
+  flex: 1;
+  padding: 16px;
+  background: #f9fafb;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Messages */
+.msg {
+  max-width: 75%;
+  padding: 12px 14px;
+  border-radius: 18px;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Friend */
+.friend {
+  background: #ffffff;
+  align-self: flex-start;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+/* User */
+.user {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  align-self: flex-end;
+  box-shadow: 0 8px 18px rgba(79,70,229,0.4);
+}
+
+/* Hover interaction */
+.msg:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Time */
+.time {
+  display: block;
+  font-size: 10px;
+  margin-top: 4px;
+  opacity: 0.6;
+}
+
+/* Footer */
+.chat-footer {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.chat-footer input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+
+/* Focus interaction */
+.chat-footer input:focus {
+  box-shadow: 0 0 0
